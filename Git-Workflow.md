@@ -1,12 +1,11 @@
 # A Rebase-Based Git Branching Model(Best suited for a team of 2 to 5 people)
 
 
-### The gist
+### Rules
 - `master` must always be deployable(**No pushing directly to the master branch**).
 - **All changes** must be made in a pull-request through a feature branch 
 - rebase continually from `develop` branch (before beginning work on a feature branch) to avoid/resolve conflicts;
 - merge feature branches into integration(develop) branch with `--no-ff` flag.
-
 
 The `master` branch stores the official release history, and the develop branch serves as an integration branch for features. All commits in the master branch are tagged with a version number and the master branch shows the latest deployable production changes.
 
@@ -115,4 +114,6 @@ the pull request number. This is useful information to have, don't just throw
 away history for the sake of it. You never know what will be useful to look at
 in the future.
 
-Reference link: [Git flow best practices](https://github.com/andela/bestpractices/wiki/Git-Workflow)
+Reference link: 
+- [Git flow best practices](https://github.com/andela/bestpractices/wiki/Git-Workflow)
+- [Git workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
