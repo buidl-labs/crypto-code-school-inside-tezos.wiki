@@ -99,3 +99,5 @@ or in a case of multiple issues:
 
 refactor: migrate codebase to typescript  
 [closes #12]
+
+Reference Link: [Git naming conventions](https://github.com/andela/bestpractices/wiki/Git-naming-conventions-and-best-practices)
