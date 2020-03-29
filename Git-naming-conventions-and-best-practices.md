@@ -47,10 +47,6 @@ The description of the PR should contain the following headings and correspondin
 #### Screenshots (if appropriate)
 ```
 
-**Example**
-
-![](https://github.com/andela/bestpractices/raw/master/img/git-naming.png)
-
 ### Commits
 
 Atomic commits should be made with the format:
