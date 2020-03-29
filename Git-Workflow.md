@@ -6,6 +6,7 @@
 - **All changes** must be made in a pull-request through a feature branch 
 - rebase continually from `develop` branch (before beginning work on a feature branch) to avoid/resolve conflicts;
 - merge feature branches into integration(develop) branch with `--no-ff` flag.
+- Merged into `develop` != In `production`
 
 The `master` branch stores the official release history, and the develop branch serves as an integration branch for features. All commits in the master branch are tagged with a version number and the master branch shows the latest deployable production changes.
 
