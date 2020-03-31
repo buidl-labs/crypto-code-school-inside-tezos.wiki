@@ -11,9 +11,10 @@
 The `master` branch stores the official release history, and the develop branch serves as an integration branch for features. All commits in the master branch are tagged with a version number and the master branch shows the latest deployable production changes.
 
 ## Example
-Assuming we have a repo set up with a `master` as a default(production branch) and `develop` branch as an integration branch.
+Assuming we have a repo set up with a `master` as (production branch) and `develop` branch as an integration branch.
 A complete example demonstrating an Integration Branch Flow is as follows:
 ```
+# create a new branch for every logical change
 git checkout -b feature-x
 # work happens on the feature-x branch
 #rebase feature-x branch with develop branch
