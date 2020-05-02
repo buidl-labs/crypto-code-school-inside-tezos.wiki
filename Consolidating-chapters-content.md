@@ -3,8 +3,11 @@
 In Lesson 1, you're going to build a "Plant Incubator" for growing your seed to defend against the upcoming zombie apocalypse.
 
 Our Incubator will maintain a database of all plants in our team
+<br/>
 Our Incubator will have a function for creating a new plant
+<br/>
 Each plant will have the power to shoot to kill zombies
+<br/>
 In later lessons, we'll add more functionality, like giving you the ability to buy plants from others! But before we get there, we have to add the basic functionality of creating new plants.
 
 How Plant Incubation works
