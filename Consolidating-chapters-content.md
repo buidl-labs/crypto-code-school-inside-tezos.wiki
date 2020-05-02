@@ -1,6 +1,6 @@
 # Chapter 1: Into to SmartyPy
 
-In Lesson 1, you're going to build a "Plant Incubator" for growing your seed to defend against the upcoming zombie apocalypse.
+In Lesson 1, you're going to build a "Plant Incubator" for growing your seed into plant to defend against the upcoming zombie apocalypse.
 
 * Our Incubator will maintain a database of all plants in our team
 * Our Incubator will have a function for creating a new plant
