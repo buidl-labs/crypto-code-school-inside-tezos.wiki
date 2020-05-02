@@ -8,7 +8,8 @@ In Lesson 1, you're going to build a "Plant Incubator" for growing your seed int
 
 In later lessons, we'll add more functionality, like giving you the ability to buy plants from others! But before we get there, we have to add the basic functionality of creating new plants.
 
-How Plant Incubation works
+### How Plant Incubation works
+
 Plant growth occurs in six stages randomly between as you progress through the chapters. At every stage, a body part will grow which will be selected at random giving each plant a unique trait.
 
 Before we start evolving our plant, allow us to give you a quick primer on: 
