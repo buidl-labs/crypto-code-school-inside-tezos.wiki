@@ -1,4 +1,4 @@
-# Chapter 1: Into to SmartyPy
+# Chapter 1: Intro to SmartyPy
 
 In Lesson 1, you're going to build a "Plant Incubator" for growing your seed into plant to defend against the upcoming zombie apocalypse.
 
